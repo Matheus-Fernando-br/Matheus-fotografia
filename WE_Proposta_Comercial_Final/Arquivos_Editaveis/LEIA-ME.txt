@@ -1,6 +1,0 @@
-Arquivos de origem da proposta WE.
-- build_pptx.py: gera o PowerPoint (python-pptx). 
-- pdf_html/: HTML + build_pdf.py do PDF de impressão (Chromium/Playwright).
-- carrossel_html/: HTML + build.py das 4 imagens do carrossel.
-- fontes/: Cormorant Garamond e Inter (licença OFL, uso comercial livre). INSTALE antes de abrir o PPTX, senão o PowerPoint substitui as fontes.
-- imagens/: logo WE Construtora extraído do book (baixa resolução; usar o arquivo original quando disponível).
